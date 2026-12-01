@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Omkar Muchlambe — Developer Portfolio" width="100%">
 
-# Hi, I'm Omkar Muchlambe 👋
+# Hi, I'm Omkar Muchlambe 
 
 ### B.Tech Computer Science & Engineering · SRM IST · Class of 2027
 
